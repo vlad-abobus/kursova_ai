@@ -36,10 +36,10 @@
 # 1. Установите зависимости
 pip install -r requirements.txt
 
-# 2. Добавьте API-ключ (файл apikey.txt в корне)
+# 2. Добавь API-ключ (файл apikey.txt в корне)
 echo "sk-or-v1-..." > apikey.txt
 
-# 3. Запустите
+# 3. Запусти
 python main.py
 ```
 
